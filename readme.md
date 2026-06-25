@@ -1,1 +1,1 @@
-# Project Repository frontened
+# Frontend Project Setup
